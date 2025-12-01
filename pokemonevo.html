@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pokemonevo.css">
+    <title id="site-title">Pokémon Effectiveness Evaluation</title>
+</head>
+<body>
+    <div class="selects" id="selects">
+        <select name="effectiveness" id="effectiveness" class="effectiveness">
+            <option value="Very-Effective">Very Effective</option>
+            <option value="Not-Very-Effective">Not Very Effective</option>
+            <option value="Neutral">Neutral</option>
+            <option value="Immune">Immune</option>
+        </select>
+    </div>
+
+    
+    <center>
+        <!-- <h2>Effectiveness coefficients -- 1, 1/2, 2, 0</h2> -->
+        <div class="error-message" id="error-message" name="error-message"></div>
+        
+        <h1 id="description" name="description" class="description">Which Pokémon is your opponent?</h1>
+        <button onclick="showNormalForm()" class="thisnormalform" id="thisnormalform"></button>
+        <button onclick="showAlolaForm()" class="thisalolaform" id="thisalolaform"></button>
+        <button onclick="showGalarForm()" class="thisgalarform" id="thisgalarform"></button>
+        <button onclick="showPaldeaForm()" class="thispaldeaform" id="thispaldeaform"></button>
+        <button onclick="showMegaEvolution()" class="thismegaevolution" id="thismegaevolution"></button>
+        <button onclick="showProtoForm()" class="thisprotoform" id="thisprotoform"></button>
+        <input type="text" id="answer" name="answer" class="answer" placeholder="Pokémon">
+        <button onclick="glitchOrExecute()" class="confirm">Confirm</button>
+        <button class="thistype" id="thistype"></button><br>
+        <div class="search-results" id="search-results" name="search-results"></div>
+        <div class="translation" id="translations"></div>
+        <br/>
+        <div style="display: flex; flex-direction: row; justify-content: center;" id="evo-display"><button style="color: black;">en</button><div class="evolutions" id="evolutions"></div></div>
+        <div style="display: flex; flex-direction: row; justify-content: center;" id="evo-displays"><button style="color: black;">de</button><div class="evolutions" id="german-evolutions"></div></div>
+
+        <h4 id="effective-title" name="effective-title" class="effective-title"></h4>
+        <div id="effective-types" class="effective-types" name="effective-types"></div>
+
+        <h4 id="very-title" name="very-title" class="very-title"></h4>
+        <div id="very-types" class="very-types" name="very-types"></div>
+    </center>
+
+    <div class="status-marker">Current Status: Gen IX (eng. 1025)</div>
+
+    <script src="pokemon-doc.js"></script>
+</body>
+</html>
